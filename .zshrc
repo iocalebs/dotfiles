@@ -1,8 +1,11 @@
-export PATH="$PATH:/Users/c/.local/bin"
+export PATH="$PATH:$HOME/.local/bin"
 
 # brew
 export PATH="/opt/homebrew/bin:$PATH"
 eval "$(/opt/homebrew/bin/brew shellenv)"
+
+# cargo
+export PATH="$HOME/.cargo/bin:$PATH"
 
 # diff
 diff() {
@@ -25,6 +28,9 @@ export PATH="$HOME/go/bin:$PATH"
 
 # ls
 alias ls='ls -1FG'
+
+# make
+export PATH="/opt/homebrew/opt/make/libexec/gnubin:$PATH"
 
 # n - https://github.com/tj/n
 export N_PREFIX="$HOME/.local/n"
