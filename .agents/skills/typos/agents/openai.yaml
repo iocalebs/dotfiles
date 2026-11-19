@@ -1,0 +1,3 @@
+interface:
+  display_name: "Typos"
+  short_description: "Check text for likely typos using contextual review"
